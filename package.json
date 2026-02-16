@@ -1,0 +1,29 @@
+{
+  "name": "seed-tools",
+  "version": "0.1.0",
+  "description": "Linter, compatibility analyzer, and registry for AI fleet seeds",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "seed-lint": "dist/cli/lint.js",
+    "seed-compat": "dist/cli/compat.js",
+    "seed-registry": "dist/cli/registry.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "node dist/cli/lint.js"
+  },
+  "keywords": ["seed", "lint", "fleet", "ai", "agents"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  },
+  "dependencies": {
+    "@iarna/toml": "^2.2.5"
+  }
+}
